@@ -1,4 +1,3 @@
-<!-- fallback_ChainNFTGateway_20261219210042_24279 -->
 
 # ChainNFTGateway
 
